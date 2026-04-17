@@ -120,18 +120,21 @@ declare namespace useragent {
     /** @deprecated */
     patch: string;
 
+    brand: string;
+
+    model: string;
+
     /**
      * The representation of a parsed Device.
+     *
      * @param [family='Other'] The name of the device
-     * @param [major='0'] Major version of the device
-     * @param [minor='0'] Minor version of the device
-     * @param [patch='0'] Patch version of the device
+     * @param [brand='Other'] The brand of the device
+     * @param [model='Other'] The model of the device
      */
     constructor(
       family?: string,
-      major?: string,
-      minor?: string,
-      patch?: string
+      brand?: string,
+      model?: string
     );
 
     /**
@@ -149,6 +152,8 @@ declare namespace useragent {
      */
     toJSON(): {
       family: string;
+      brand: string;
+      model: string;
       major: string | undefined;
       minor: string | undefined;
       patch: string | undefined;

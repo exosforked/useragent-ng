@@ -282,9 +282,8 @@ OperatingSystem.prototype.toJSON = function toJSON(){
  *
  * @constructor
  * @param {String} family The name of the device
- * @param {String} major Major version of the device
- * @param {String} minor Minor version of the device
- * @param {String} patch Patch version of the device
+ * @param {String} brand The brand of the device 
+ * @param {String} model The model of the device 
  * @api public
  */
 function Device(family, brand, model) {
